@@ -1,0 +1,33 @@
+# Sırlar / kişisel ayarlar
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+local.properties
+
+# Android
+android-host/.gradle/
+android-host/build/
+android-host/.idea/
+android-host/local.properties
+*.apk
+*.aab
+
+# .NET
+windows-client/bin/
+windows-client/obj/
+*.user
+.vs/
+
+# Go
+server/server
+server/*.exe
+
+# Kayıtlar / test çıktıları
+*.mp4
+*.log
+
+# İşletim sistemi
+Thumbs.db
+.DS_Store
